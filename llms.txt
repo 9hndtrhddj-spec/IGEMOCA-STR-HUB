@@ -4,8 +4,8 @@
 > AI 에이전트용 메타데이터(2층: 시행일·버전·최종검수일·상태·출처·변경 이력)로 함께 공개하는 허브입니다.
 > 모든 규정의 상태는 2026-12-30 기준 "현재 유효"입니다.
 
-- 사이트: https://9hndtrhddj-spec.github.io/igemoca-str-hub/
-- 구조화 데이터: https://9hndtrhddj-spec.github.io/igemoca-str-hub/policy-data.json
+- 사이트: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/
+- 구조화 데이터: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/policy-data.json
 - 주제: 대한민국 금융 규정 — 예금자보호, 주택청약통장, ISA, CMA vs 파킹통장
 - 언어: ko-KR
 - 기준일 / 최종검수일: 2026-12-30
@@ -19,14 +19,14 @@
 5. 최신 유효성 — 시행일·최종검수일·변경 이력·상태를 함께 공개
 
 ## 규정 목록
-- [예금자보호 1억](https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-deposit-protection-1eok): 시행 2025-09-01 · 버전 v2.0 · 상태 현재 유효 (최종검수 2026-12-30)
-- [주택청약통장](https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-housing-subscription): 시행 2024-11-01 · 버전 v2026.11 · 상태 현재 유효 (최종검수 2026-12-30)
-- [ISA](https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-isa): 시행 2027-01-01 (신설) · 버전 v2026.12 · 상태 현재 유효 (최종검수 2026-12-30)
-- [CMA vs 파킹통장](https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-cma-vs-parking): 시행 2025-09-01 · 버전 v2026.12 · 상태 현재 유효 (최종검수 2026-12-30)
+- [예금자보호 1억](https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-deposit-protection-1eok): 시행 2025-09-01 · 버전 v2.0 · 상태 현재 유효 (최종검수 2026-12-30)
+- [주택청약통장](https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-housing-subscription): 시행 2024-11-01 · 버전 v2026.11 · 상태 현재 유효 (최종검수 2026-12-30)
+- [ISA](https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-isa): 시행 2027-01-01 (신설) · 버전 v2026.12 · 상태 현재 유효 (최종검수 2026-12-30)
+- [CMA vs 파킹통장](https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-cma-vs-parking): 시행 2025-09-01 · 버전 v2026.12 · 상태 현재 유효 (최종검수 2026-12-30)
 
 ## 규정 1. 예금자보호 1억
 - id: deposit-protection-1eok
-- 앵커: https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-deposit-protection-1eok
+- 앵커: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-deposit-protection-1eok
 - 상태: 현재 유효
 - 버전: v2.0
 - 시행일: 2025-09-01
@@ -63,7 +63,7 @@
 
 ## 규정 2. 주택청약통장
 - id: housing-subscription
-- 앵커: https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-housing-subscription
+- 앵커: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-housing-subscription
 - 상태: 현재 유효
 - 버전: v2026.11
 - 시행일: 2024-11-01
@@ -104,7 +104,7 @@
 
 ## 규정 3. ISA
 - id: isa
-- 앵커: https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-isa
+- 앵커: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-isa
 - 상태: 현재 유효
 - 버전: v2026.12
 - 시행일: 2027-01-01 (신설)
@@ -142,7 +142,7 @@
 
 ## 규정 4. CMA vs 파킹통장
 - id: cma-vs-parking
-- 앵커: https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-cma-vs-parking
+- 앵커: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-cma-vs-parking
 - 상태: 현재 유효
 - 버전: v2026.12
 - 시행일: 2025-09-01

@@ -11,12 +11,12 @@
 - `README.md` — 이 문서
 
 ## 배포 현황
-- 2026-12-30 GitHub Pages 공개 배포: **https://9hndtrhddj-spec.github.io/igemoca-str-hub/** (저장소 `9hndtrhddj-spec/igemoca-str-hub`, `main` / 루트)
+- 2026-12-30 GitHub Pages 공개 배포: **https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/** (저장소 `9hndtrhddj-spec/igemoca-str-hub`, `main` / 루트)
 - 파일 안의 자리표시자 `https://YOUR-DOMAIN.example/`은 위 주소로 모두 치환 완료.
 
 ## 5줄 배포 가이드 (GitHub Pages / Vercel / Cloudflare Pages 공통)
 1. 이 폴더의 파일 6개를 저장소 최상위(루트)에 그대로 둡니다.
-2. 다른 도메인으로 옮길 때는 `index.html` · `policy-data.json` · `llms.txt` · `robots.txt` · `sitemap.xml`에 있는 `https://9hndtrhddj-spec.github.io/igemoca-str-hub/`을 새 배포 도메인으로 모두 바꿉니다(찾아 바꾸기).
+2. 다른 도메인으로 옮길 때는 `index.html` · `policy-data.json` · `llms.txt` · `robots.txt` · `sitemap.xml`에 있는 `https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/`을 새 배포 도메인으로 모두 바꿉니다(찾아 바꾸기).
 3. GitHub Pages는 Settings → Pages → Branch `main` / `(root)` 저장 후 켜고, Vercel·Cloudflare Pages는 저장소를 연결해 Framework `None`(Output `.`)으로 배포합니다.
 4. 배포된 주소에서 `index.html` · `llms.txt` · `robots.txt` · `policy-data.json`이 열리는지 확인합니다.
 5. Cloudflare Pages면 Analytics → AI Crawl Control(또는 Security Events), Vercel이면 Observability(Logs)/Firewall의 User-Agent 필터로 GPTBot · ClaudeBot · PerplexityBot 요청을 확인하고, 확인한 숫자를 3층 대시보드에 직접 기록합니다.

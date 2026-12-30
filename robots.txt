@@ -14,4 +14,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://9hndtrhddj-spec.github.io/igemoca-str-hub/sitemap.xml
+Sitemap: https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/sitemap.xml

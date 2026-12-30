@@ -4,7 +4,7 @@
   "description": "2026-12-30 기준 한국 금융 규정 4종을 사람용 요약과 AI용 STR 메타데이터로 정리한 허브 데이터",
   "asOf": "2026-12-30",
   "lastVerified": "2026-12-30",
-  "baseUrl": "https://9hndtrhddj-spec.github.io/igemoca-str-hub/",
+  "baseUrl": "https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/",
   "strCriteria": [
     {
       "no": "01",
@@ -44,7 +44,7 @@
       "version": "v2.0",
       "effectiveDate": "2025-09-01",
       "lastVerified": "2026-12-30",
-      "anchor": "https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-deposit-protection-1eok",
+      "anchor": "https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-deposit-protection-1eok",
       "keyFigures": [
         {
           "label": "1인당 보호한도 (원금+소정 이자)",
@@ -140,7 +140,7 @@
       "version": "v2026.11",
       "effectiveDate": "2024-11-01",
       "lastVerified": "2026-12-30",
-      "anchor": "https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-housing-subscription",
+      "anchor": "https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-housing-subscription",
       "keyFigures": [
         {
           "label": "공공분양 월 납입 인정액",
@@ -255,7 +255,7 @@
       "version": "v2026.12",
       "effectiveDate": "2027-01-01 (신설)",
       "lastVerified": "2026-12-30",
-      "anchor": "https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-isa",
+      "anchor": "https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-isa",
       "keyFigures": [
         {
           "label": "일반 ISA 비과세 한도 (일반형·서민형)",
@@ -353,7 +353,7 @@
       "version": "v2026.12",
       "effectiveDate": "2025-09-01",
       "lastVerified": "2026-12-30",
-      "anchor": "https://9hndtrhddj-spec.github.io/igemoca-str-hub/#policy-cma-vs-parking",
+      "anchor": "https://9hndtrhddj-spec.github.io/IGEMOCA-STR-HUB/#policy-cma-vs-parking",
       "keyFigures": [
         {
           "label": "파킹통장 보호한도 (원금+이자)",
