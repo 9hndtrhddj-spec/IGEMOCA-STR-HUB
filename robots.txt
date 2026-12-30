@@ -1,0 +1,17 @@
+# 이게모카 STR 허브 — AI 크롤러 허용 (2026-12-30)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://9hndtrhddj-spec.github.io/igemoca-str-hub/sitemap.xml
